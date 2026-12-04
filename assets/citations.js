@@ -1,13 +1,13 @@
-/* v1.11 週更 2026-11-27。每句原文都要能在 source/ 對應檔案中逐字找到。 */
+/* v1.12 週更 2026-12-04。每句原文都要能在 source/ 對應檔案中逐字找到。 */
 window.CITES={
- "v": "1.11",
- "generated": "2026-11-27",
+ "v": "1.12",
+ "generated": "2026-12-04",
  "docs": {
   "handout": {
    "t": "《2026 115-1 AIXGS 課程航線 Course Sail》",
    "u": "http://tiny.cc/aixgs2026",
-   "date": "快照 2026-11-27",
-   "f": "2026-11-27/course-sail.md"
+   "date": "快照 2026-12-04",
+   "f": "2026-12-04/course-sail.md"
   },
   "syllabus": {
    "t": "《2026_115-1台大_AI-X-Gs_syllabus v1.1》",
@@ -230,6 +230,90 @@ window.CITES={
    "u": "https://docs.google.com/document/d/1u5FvegMDxyQBZxrzrehYl4eVDSa6pOTZTQGcmONJ7hI/edit?usp=sharing",
    "date": "林益全，2026.11.26",
    "f": "linked/document-1u5FvegMDxyQBZxrzrehYl4eVDSa6pOTZTQGcmONJ7hI.txt"
+  },
+  "d1127": {
+   "t": "〈誰替你的錯誤買單?AI迷霧中，資本是一份不確定性的保單〉",
+   "u": "https://docs.google.com/document/d/1gxrZPI-MGMiuEGljx66_tiGKNKGm0xhraIuiY8n387Q/edit?usp=sharing",
+   "date": "林益全，2026.11.27",
+   "f": "linked/document-1gxrZPI-MGMiuEGljx66_tiGKNKGm0xhraIuiY8n387Q.txt"
+  },
+  "d1128": {
+   "t": "〈資本的耐心期限：AI 迷霧中，創業者真正購買的是時間〉",
+   "u": "https://docs.google.com/document/d/1QKxofDv4xJMTuhD5mj6kqL_Nb2lICmKhYkTsRhUlzW8/edit?usp=sharing",
+   "date": "林益全，2026.11.28",
+   "f": "linked/document-1QKxofDv4xJMTuhD5mj6kqL_Nb2lICmKhYkTsRhUlzW8.txt"
+  },
+  "k1": {
+   "t": "〈【實務行動口訣。第一講】想想為什麼：AI 給得出答案，問題卻要你自己問〉",
+   "u": "https://docs.google.com/document/d/14ldlmmB8Yb2CL4FW2hQ_Jcg_Mmwtn2JCtGoSbrnXHww/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-14ldlmmB8Yb2CL4FW2hQ_Jcg_Mmwtn2JCtGoSbrnXHww.txt"
+  },
+  "k2": {
+   "t": "〈【實務行動口訣。第二講】我應該是誰：AI 能扮演任何人，你要成為誰？〉",
+   "u": "https://docs.google.com/document/d/1o8mJQMrG7P_k5mNqhuEpD5zZjmvIpfSmt1gbkLLGOI4/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1o8mJQMrG7P_k5mNqhuEpD5zZjmvIpfSmt1gbkLLGOI4.txt"
+  },
+  "k3": {
+   "t": "〈【實務行動口訣。第三講】我不太了解：AI 什麼都敢答，領導者更要敢說不知道〉",
+   "u": "https://docs.google.com/document/d/1YuEPIOMm2a2oVK1SpCPorhOVwNZa7YcM0fkP2k2NjkU/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1YuEPIOMm2a2oVK1SpCPorhOVwNZa7YcM0fkP2k2NjkU.txt"
+  },
+  "k4": {
+   "t": "〈【實務行動口訣。第四講】你怎麼看呢：AI 什麼都肯回答，領導者的價值是問出別人的想法〉",
+   "u": "https://docs.google.com/document/d/1qu3WiFPAE5hlNOf-c2f15Bts-iNhyDoPcNa8fU6w5h0/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1qu3WiFPAE5hlNOf-c2f15Bts-iNhyDoPcNa8fU6w5h0.txt"
+  },
+  "k5": {
+   "t": "〈【實務行動口訣。第五講】要改變什麼：AI 讓行動越來越快，真正的改變卻在目標與心智〉",
+   "u": "https://docs.google.com/document/d/1B9fd91WiExJ5qNgo4OpM_P_AMG1ctlJaBRQfIMj0Jnc/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1B9fd91WiExJ5qNgo4OpM_P_AMG1ctlJaBRQfIMj0Jnc.txt"
+  },
+  "k6": {
+   "t": "〈【實務行動口訣。第六講】讓我來處理：AI 能代勞執行，承擔卻無法外包〉",
+   "u": "https://docs.google.com/document/d/1KtHUZpTiU7EvyFhul7LkZcT73CtjtgKIHHNJz71Q9kQ/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1KtHUZpTiU7EvyFhul7LkZcT73CtjtgKIHHNJz71Q9kQ.txt"
+  },
+  "k7": {
+   "t": "〈【實務行動口訣。第七講】我講個例子：AI 寫得出好故事，打動人的卻是那面鏡子〉",
+   "u": "https://docs.google.com/document/d/1vpNbK_7jbH_oDigcHGUGscdyQDc5BIcTeKF9poqK6xA/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1vpNbK_7jbH_oDigcHGUGscdyQDc5BIcTeKF9poqK6xA.txt"
+  },
+  "k8": {
+   "t": "〈【實務行動口訣。第八講】失敗的轉機：AI 讓失敗變得更快更多，真正的分水嶺是怎麼對待它〉",
+   "u": "https://docs.google.com/document/d/1SpWiMvIePfcNjsuIMGJESycxiLRDtNBa7e5q-tduYkw/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1SpWiMvIePfcNjsuIMGJESycxiLRDtNBa7e5q-tduYkw.txt"
+  },
+  "k9": {
+   "t": "〈【實務行動口訣。第九講】我的理解是：AI 會教知識，把價值傳下去的卻是領導者自己〉",
+   "u": "https://docs.google.com/document/d/1nYCEqbf6_cyr1AIrSk9-mYeTKen528U4s3n6portiDE/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版",
+   "f": "linked/document-1nYCEqbf6_cyr1AIrSk9-mYeTKen528U4s3n6portiDE.txt"
+  },
+  "med": {
+   "t": "〈打破「反摩爾定律」的認知邊界：在高度不確定性時代，企業如何以「多面向思維」駕馭 AI 與跨界重組？〉",
+   "u": "https://docs.google.com/document/d/1C3mBxevSFRdVU01Iw5kD2WUcDivwYbDrUpoEOnVxx5M/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1C3mBxevSFRdVU01Iw5kD2WUcDivwYbDrUpoEOnVxx5M.txt"
+  },
+  "ord": {
+   "t": "〈【實務行動 — 九口訣】度化智能九句口訣的用法：排序，才是不確定年代最貴的決策〉",
+   "u": "https://docs.google.com/document/d/1bDJ5Yy24ybCjkL2EqteDcghMjoFxfavYWmw_UTM8aWg/edit?usp=sharing",
+   "date": "林益全，度化智能・管理實務行動口訣 2026 版｜總結篇",
+   "f": "linked/document-1bDJ5Yy24ybCjkL2EqteDcghMjoFxfavYWmw_UTM8aWg.txt"
+  },
+  "gc": {
+   "t": "〈告別大圓航線的線性迷思：從太平洋三萬英尺高空的「繞道」，看 AI 與地緣動盪下的「多面向」動態決策〉",
+   "u": "https://docs.google.com/document/d/12EOy0EzIdWZ5ZXLMtS2A1P0CrVAMGqVQurUQsOzhNW4/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-12EOy0EzIdWZ5ZXLMtS2A1P0CrVAMGqVQurUQsOzhNW4.txt"
   }
  },
  "byCite": {
@@ -1271,10 +1355,9 @@ window.CITES={
      "loc": "❸ 2026/12/05",
      "q": [
       {
-       "t": "🚩 *台大管理學院一號館 B1 國學講堂*** *【⚠️教室不同，請留意】*",
+       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
        "m": [
-        "⚠️教室不同",
-        "國學講堂"
+        "104教室"
        ]
       }
      ]
@@ -3959,17 +4042,15 @@ window.CITES={
      "loc": "❸ 2026/12/05 模組三",
      "q": [
       {
-       "t": "🪡 AI-FIRST 推進下的地緣商業模式、策略與跨境談判**\n**🕜 09:00 ～ 18:00**\n**🚩 *台大管理學院一號館 B1 國學講堂*** *【⚠️教室不同，請留意】*",
+       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
        "m": [
-        "推進下的地緣商業模式、策略與跨境談判",
-        "台大管理學院一號館"
+        "104教室"
        ]
       },
       {
-       "t": "🚩 *台大管理學院一號館 B1 國學講堂*** *【⚠️教室不同，請留意】*\n🗣️立體個案：漸強實驗室 AI 轉型之路：深耕本業，還是跨境延伸？\n薛覲創辦人（漸強實驗室）",
+       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
        "m": [
-        "轉型之路：深耕本業，還是跨境延伸？",
-        "薛覲創辦人（漸強實驗室）"
+        "104教室"
        ]
       }
      ]
@@ -4049,9 +4130,9 @@ window.CITES={
        ]
       },
       {
-       "t": "🚩 *台大管理學院一號館 B1 國學講堂*** *【⚠️教室不同，請留意】*",
+       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
        "m": [
-        "國學講堂"
+        "104教室"
        ]
       }
      ]
@@ -5772,6 +5853,16 @@ window.CITES={
        "m": []
       }
      ]
+    },
+    {
+     "d": "d1127",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "用這個角度看，募資的核心不是估值，而是一份保單：你在決定，未來那些算不出機率的錯誤，由誰來和你一起買單。",
+       "m": []
+      }
+     ]
     }
    ]
   },
@@ -5791,6 +5882,322 @@ window.CITES={
       },
       {
        "t": "兩位業師所處的產業特性與發展脈絡截然不同，同樣面臨 AI、政策及地緣政治等不同面向所帶來的變化與挑戰。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/11/28": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/11/28 日更",
+     "q": [
+      {
+       "t": "我們總以為創業缺的是資金，其實缺的是時間。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "d1128",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "資金的價值不在金額，而在它的耐心期限，是否與不確定性的半衰期相符。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/11/29": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/11/29第一講 日更",
+     "q": [
+      {
+       "t": "答案變便宜之後，真正稀缺的，是能不能問對問題。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k1",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "答案變便宜之後，真正稀缺的，是能不能問對問題。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/11/29第二講 日更",
+     "q": [
+      {
+       "t": "這讓我重新思考一個老問題：當「能做什麼」不再稀缺，「我是誰」就成了管理者最後的籌碼。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k2",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "這讓我重新思考一個老問題：當「能做什麼」不再稀缺，「我是誰」就成了管理者最後的籌碼。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/11/30": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/11/30第三講 日更",
+     "q": [
+      {
+       "t": "當機器永遠有答案，人的價值就不再是「有答案」，而是知道哪些答案可以信、哪些問題還沒有人真正理解。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k3",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "當機器永遠有答案，人的價值就不再是「有答案」，而是知道哪些答案可以信、哪些問題還沒有人真正理解。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/11/30第四講 日更",
+     "q": [
+      {
+       "t": "當答案變得便宜，真正稀缺的是問對問題的能力，以及從真人口中問出他們真實想法的能力。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k4",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "當答案變得便宜，真正稀缺的是問對問題的能力，以及從真人口中問出他們真實想法的能力。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/01": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/01第五講 日更",
+     "q": [
+      {
+       "t": "AI 讓我們的行動越來越快，但行動越快，方向錯了的代價就越大。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k5",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "AI 讓我們的行動越來越快，但行動越快，方向錯了的代價就越大。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/12/01第六講 日更",
+     "q": [
+      {
+       "t": "執行可以外包，但承擔不能。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k6",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "執行可以外包，但承擔不能。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/02": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/02第七講 日更",
+     "q": [
+      {
+       "t": "故事變得便宜了，但是打動人的條件並沒有變。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k7",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "故事變得便宜了，但是打動人的條件並沒有變。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/12/02第八講 日更",
+     "q": [
+      {
+       "t": "它要提醒我們的是，失敗發生的時候，不要只問「怎麼會這樣」，還要問「我手上多了什麼」。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k8",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "它要提醒我們的是，失敗發生的時候，不要只問「怎麼會這樣」，還要問「我手上多了什麼」。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/03": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/03第九講 日更",
+     "q": [
+      {
+       "t": "所以我想問的是：當知識不再稀缺，領導者還需要教什麼？我的答案是：價值、判斷與意義，也就是知識背後的那個「為什麼」。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "k9",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "所以我想問的是：當知識不再稀缺，領導者還需要教什麼？我的答案是：價值、判斷與意義，也就是知識背後的那個「為什麼」。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/12/03焦點 日更",
+     "q": [
+      {
+       "t": "這也正是本週六台大課堂上，我將與跨國藥業重量級業師深度對談的核心命題——邀您一起在變動中重新定義賽局。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "med",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "這也正是我本週六（12 月 5 日）在台大管理學院《多面向思維：未來領導者的 AI 與地緣政治思考模式》整日工作坊中，準備與同學及跨國藥業重量級業師深度拆解的核心命題。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/04": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/04九口訣 日更",
+     "q": [
+      {
+       "t": "排序本身就是決策，而這個決策，沒有人能替你承擔。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "ord",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "這篇總結想說的是：在高度不確定的環境中，決定先說哪一句、後說哪一句，本身就是一個重要的決策。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/12/04航線 日更",
+     "q": [
+      {
+       "t": "這張打破慣性的航圖，正是當代企業在 AI 與高度不確定性時代下，必須從單一維度的「線性優化」，轉向「多面向動態決策」的最佳隱喻。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "gc",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在三萬英尺的高空，我盯著機上娛樂系統的飛行地圖，看著代表班機的白色圖示，沿著一條明顯向南偏移的綠色弧線，橫越廣闊的中太平洋海面，準備返回台北。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜期末教學意見調查": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "期末教學意見調查",
+     "q": [
+      {
+       "t": "邀請本學期正式選修 AIXGS 的同學，在 **12/7（一）至 12/18（五）** 填寫臺大期末教學意見調查。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜度化智能學習平台": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "度化智能學習平台",
+     "q": [
+      {
+       "t": "一場課堂活動，讓原本在不同課程參與的夥伴有了合作的機會。",
        "m": []
       }
      ]
