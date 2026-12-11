@@ -1,12 +1,12 @@
-/* v1.12 週更：快照 2026-12-04；日更 11/27 全文連結、新增 11/28–12/04（九句口訣系列、焦點議題）、12/05 教室更換、期末教學意見調查 */
+/* v1.13 週更：快照 2026-12-11；新增 12/06–12/11 日更與 12/07 談判延伸閱讀、模組四業師職稱更新、組內互評 */
 window.COURSE={
  "meta": {
   "title": "多面向思維：未來領導者的AI與地緣政治思考模式",
   "en": "Multifaceted Mindset: The AI-X-Gs Framework for Global Leaders",
   "term": "2026 115-1",
   "instructor": "林益全 Dr. William Lin",
-  "snapshot": "2026-12-04",
-  "version": "v1.12",
+  "snapshot": "2026-12-11",
+  "version": "v1.13",
   "docTitle": "2026 115-1 AIXGS 課程航線 Course Sail"
  },
  "framework": {
@@ -435,7 +435,7 @@ window.COURSE={
    "speakers": [
     [
      "公共政策的決策與AI",
-     "饒慶鈺（前新北市秘書處長）"
+     "饒慶鈺（台東縣新科議員，前外交官）"
     ],
     [
      "韌性創新──從國防、數位通訊到全民參與的未來",
@@ -553,6 +553,13 @@ window.COURSE={
    "k": "due",
    "x": "期末口頭報告：每組 5 分鐘口頭論述＋10 分鐘 Q&A 與交流回饋；方法工具 AI-X-Gs 模型、SOFT 分析、CLEAR 執行機制",
    "src": "課程航線 Tab 1｜❹ 2026/12/12；教學大綱 v1.1｜期末考；模組二簡報 第 38 頁；課程航線 Tab 1｜EIP 11/09～11/15"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "小組組內互評截止（下課前）",
+   "k": "due",
+   "x": "每位同學各自進入所屬組別表單互評，不需評自己",
+   "src": "課程航線 Tab 1｜小組組內互評"
   }
  ],
  "assignments": [
@@ -1025,7 +1032,7 @@ window.COURSE={
    {
     "m": "模組四",
     "name": "饒慶鈺",
-    "org": "前新北市秘書處長",
+    "org": "台東縣新科議員，前外交官",
     "topic": "公共政策的決策與AI",
     "diff": ""
    },
@@ -1939,6 +1946,143 @@ window.COURSE={
     "地緣",
     "多面向"
    ]
+  },
+  {
+   "d": "12/06",
+   "t": "AI-First 時代下的傑文斯悖論 (Jevons Paradox)",
+   "u": "https://docs.google.com/document/d/1GsS5X8HVaCaNL8vkukESxWgEkmlcgFheMKZax_R_tas/edit?usp=sharing",
+   "k": "老師主張：AI 不但不會減少工作職缺，反而會大幅增加；效率提高、門檻降低，被壓抑的需求會釋放，效率不是煞車而是油門（從 1865 年煤炭的傑文斯悖論談起）。",
+   "tags": [
+    "AI",
+    "決策"
+   ]
+  },
+  {
+   "d": "12/06",
+   "t": "造局者：重塑賽局的未來領導力",
+   "u": "https://docs.google.com/document/d/1Bb6ji5s8Df6NiEwaflaTzPPyc1_kBjIqLSD8oee0Jts/edit?usp=sharing",
+   "k": "領導力的下一個戰場在桌子還沒擺好之前。「造局點」是能被多方共同看見、共同操作的對象，把「人盯著人」的對峙改成「人圍著物」的協作；涵蓋共同注意、謝林點、邊界物、超級目標與三維談判。",
+   "tags": [
+    "領導",
+    "談判"
+   ]
+  },
+  {
+   "d": "12/07",
+   "t": "談判掃描器：用七個問題，把每一場交易變成「可預演的未來」",
+   "u": "https://docs.google.com/document/d/1ZVX-M0SQevXSofsjaHo34rNdL_mfCKn4dodkzaekyCg/edit?usp=sharing",
+   "k": "12/07 為週六課程（模組三）延伸閱讀之一：談判與生態圈建構的工具文章，用七個問題預演交易。",
+   "tags": [
+    "談判",
+    "決策"
+   ]
+  },
+  {
+   "d": "12/07",
+   "t": "三維談判：在高度不確定性時代，把每一場協商變成可設計的「機會創造」",
+   "u": "https://docs.google.com/document/d/17zhfHQ6PI4-A7GpkdHE0VHTQ3je1IJyufzKRHioqEAM/edit?usp=sharing",
+   "k": "12/07 延伸閱讀：造局者的三維談判，以「第三物」把僵局變成合作。",
+   "tags": [
+    "談判",
+    "決策"
+   ]
+  },
+  {
+   "d": "12/07",
+   "t": "從交易到生態系：聯盟建設才是談判的真正戰場",
+   "u": "https://docs.google.com/document/d/1Jap5XoCdhu2A_r2uaqx_AcP9xYoddJPtWAgfEx58k7w/edit?usp=sharing",
+   "k": "12/07 延伸閱讀：複雜地緣政治與商業競合中，贏家是會設局、建立聯盟的人。",
+   "tags": [
+    "談判",
+    "地緣"
+   ]
+  },
+  {
+   "d": "12/07",
+   "t": "造局者：面對全球複雜賽局，未來領導者必須學會打造自己的生態系",
+   "u": "https://docs.google.com/document/d/1gjI7FlcixxiO6TpSLJcuSVYfEfv5UC8JbZ8z8GYBdTQ/edit?usp=sharing",
+   "k": "12/07 延伸閱讀：未來領導者要學會打造自己的生態系。",
+   "tags": [
+    "領導",
+    "談判"
+   ]
+  },
+  {
+   "d": "12/07",
+   "t": "當世界變成多面向賽局：跨文化、多階段與多方談判的「Meta-Geo-Strategy」",
+   "u": "https://docs.google.com/document/d/1yRXr75qwMEYwMqSTOX1MBKVTMuF4z07AIveB5zLPRSo/edit?usp=sharing",
+   "k": "12/07 延伸閱讀：跨文化、多階段與多方談判的 Meta-Geo-Strategy。",
+   "tags": [
+    "談判",
+    "地緣"
+   ]
+  },
+  {
+   "d": "12/08",
+   "t": "演算法之外的真正賭局：當 AI 讓預測變便宜，企業該如何重構「多面向」的造局能力？",
+   "u": "https://docs.google.com/document/d/1-rTtBC-zUCMJXyIvxgDwc-1gYIjDXAF6nno05b8uEdE/edit?usp=sharing",
+   "k": "以智慧戒指為例：不確定性沒有消失，只是從演算法「搬家」到臨床證據、法規監管與夥伴關係等下游互補資產；在醫療賽局宜用效果邏輯與實質選擇權，以小額分階段投入買下選擇權。",
+   "tags": [
+    "決策",
+    "AI"
+   ]
+  },
+  {
+   "d": "12/09",
+   "t": "誰在說誰的故事？撕開「全球治理」背後的霸權面具",
+   "u": "https://docs.google.com/document/d/1vz24rpyYx95RuOn6AArz3HpAxe_eto3kUqKiKPtKreM/edit?usp=sharing",
+   "k": "老師課堂上常問「Whose story are you telling?」；「全球治理」「基於規則的國際秩序」等宏大詞彙，背後是權力與敘事之爭，引用 Shiller（2017）談流行敘事。",
+   "tags": [
+    "地緣",
+    "治理"
+   ]
+  },
+  {
+   "d": "12/10",
+   "t": "跨越典範轉移的資本賽局：在 AI 時代與高度不確定性中，如何辨識能贏得「下一個賽道（X）」的決策者？",
+   "u": "https://docs.google.com/document/d/1icTfSQjyuZ74p54IrX4qC8Zbn8_891tnpAmpGAPEIWM/edit?usp=sharing",
+   "k": "依文章所述，一項涵蓋近五萬筆創投交易的史丹佛研究顯示，決定投資成敗的關鍵不是機構光環；老師把樞紐放在代表 Next 與 Cross 的「X」。",
+   "tags": [
+    "決策",
+    "資本"
+   ]
+  },
+  {
+   "d": "12/11",
+   "t": "當局勢不再按劇本走：高度不確定性下，領導者的十個多面向思維準則",
+   "u": "https://docs.google.com/document/d/1EMJbUmSB_8gAZw-IPSnwt8GmF-Zv3bGYo4e95C266Kw/edit?usp=sharing",
+   "k": "以 2026/11/12 黃仁勳辭職風暴為線索，串起十個思維模式（快變量與慢變量、面向破框、沃德利地圖等）；預測變便宜、不確定性沒變少，AI 越強，領導者越需說「我決定」並接著說「我負責」。",
+   "tags": [
+    "決策",
+    "多面向"
+   ]
+  },
+  {
+   "d": "12/10",
+   "t": "去年文章（模組四參考）：當世界一再宣稱「我們正在維護和平」時，真正該警惕的是什麼？",
+   "u": "https://docs.google.com/document/d/1qRvf0u_HNlMpHCjNwxxePofxIAOF5ruEYVIudhdJufo/edit?usp=sharing",
+   "k": "講義 12/10 列出的模組四參考文章之一（老師去年寫的三篇）。",
+   "tags": [
+    "治理"
+   ]
+  },
+  {
+   "d": "12/10",
+   "t": "去年文章（模組四參考）：當理性集體走向毀滅：公地悲劇，其實是一場「共同知識失靈」",
+   "u": "https://docs.google.com/document/d/1Bsp3xbEIEDh7NEVMDCfConrD27sDJte1i88rXw8T9sY/edit?usp=sharing",
+   "k": "講義 12/10 列出的模組四參考文章之一（老師去年寫的三篇）。",
+   "tags": [
+    "治理"
+   ]
+  },
+  {
+   "d": "12/10",
+   "t": "去年文章（模組四參考）：當沉默成為理性選擇：共同知識、權力與治理的隱形戰場",
+   "u": "https://docs.google.com/document/d/1onjgD0W041xhf1TXKaa8ifHdR1A0Ex6CSpOGlYOs_QU/edit?usp=sharing",
+   "k": "講義 12/10 列出的模組四參考文章之一（老師去年寫的三篇）。",
+   "tags": [
+    "治理"
+   ]
   }
  ],
  "prereading": {
@@ -2536,6 +2680,16 @@ window.COURSE={
    "度化智能學習平台（模組三）",
    "助教 Shanon 與庭維把課堂「鄰近可能」便條紙活動做成線上版，含「共創群島」島民角色與 AI Prompt；12/5 模組三由參與共創的夥伴分享（邀請碼不放在本指南，請見講義）",
    "課程航線 Tab 1｜度化智能學習平台"
+  ],
+  [
+   "12/12 小組組內互評",
+   "12/11 版講義：請於 12/12（六）下課前完成；每位同學各自進入所屬組別表單（第一～六組），不需評自己",
+   "課程航線 Tab 1｜小組組內互評"
+  ],
+  [
+   "模組三／四課前導讀（SLC）",
+   "講義新增 Student Leadership Council 導讀：模組四「永續與跨世代挑戰的全球治理」，作者張守豐（台大電信所碩二）",
+   "課程航線 Tab 1｜Student Leadership Council Initiative"
   ]
  ],
  "quiz": [

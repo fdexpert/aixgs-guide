@@ -1,13 +1,13 @@
-/* v1.12 週更 2026-12-04。每句原文都要能在 source/ 對應檔案中逐字找到。 */
+/* v1.13 週更 2026-12-11。 */
 window.CITES={
- "v": "1.12",
- "generated": "2026-12-04",
+ "v": "1.13",
+ "generated": "2026-12-11",
  "docs": {
   "handout": {
    "t": "《2026 115-1 AIXGS 課程航線 Course Sail》",
    "u": "http://tiny.cc/aixgs2026",
-   "date": "快照 2026-12-04",
-   "f": "2026-12-04/course-sail.md"
+   "date": "快照 2026-12-11",
+   "f": "2026-12-11/course-sail.md"
   },
   "syllabus": {
    "t": "《2026_115-1台大_AI-X-Gs_syllabus v1.1》",
@@ -314,6 +314,72 @@ window.CITES={
    "u": "https://docs.google.com/document/d/12EOy0EzIdWZ5ZXLMtS2A1P0CrVAMGqVQurUQsOzhNW4/edit?usp=sharing",
    "date": "林益全",
    "f": "linked/document-12EOy0EzIdWZ5ZXLMtS2A1P0CrVAMGqVQurUQsOzhNW4.txt"
+  },
+  "j1206": {
+   "t": "AI-First 時代下的傑文斯悖論 (Jevons Paradox)",
+   "u": "https://docs.google.com/document/d/1GsS5X8HVaCaNL8vkukESxWgEkmlcgFheMKZax_R_tas/edit?usp=sharing",
+   "date": "林益全，2026.12.06",
+   "f": "linked/document-1GsS5X8HVaCaNL8vkukESxWgEkmlcgFheMKZax_R_tas.txt"
+  },
+  "j1206b": {
+   "t": "造局者：重塑賽局的未來領導力",
+   "u": "https://docs.google.com/document/d/1Bb6ji5s8Df6NiEwaflaTzPPyc1_kBjIqLSD8oee0Jts/edit?usp=sharing",
+   "date": "林益全，2026.12.06",
+   "f": "linked/document-1Bb6ji5s8Df6NiEwaflaTzPPyc1_kBjIqLSD8oee0Jts.txt"
+  },
+  "n1": {
+   "t": "談判掃描器：用七個問題，把每一場交易變成「可預演的未來」",
+   "u": "https://docs.google.com/document/d/1ZVX-M0SQevXSofsjaHo34rNdL_mfCKn4dodkzaekyCg/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1ZVX-M0SQevXSofsjaHo34rNdL_mfCKn4dodkzaekyCg.txt"
+  },
+  "n2": {
+   "t": "三維談判：在高度不確定性時代，把每一場協商變成可設計的「機會創造」",
+   "u": "https://docs.google.com/document/d/17zhfHQ6PI4-A7GpkdHE0VHTQ3je1IJyufzKRHioqEAM/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-17zhfHQ6PI4-A7GpkdHE0VHTQ3je1IJyufzKRHioqEAM.txt"
+  },
+  "n3": {
+   "t": "從交易到生態系：聯盟建設才是談判的真正戰場",
+   "u": "https://docs.google.com/document/d/1Jap5XoCdhu2A_r2uaqx_AcP9xYoddJPtWAgfEx58k7w/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1Jap5XoCdhu2A_r2uaqx_AcP9xYoddJPtWAgfEx58k7w.txt"
+  },
+  "n4": {
+   "t": "造局者：面對全球複雜賽局，未來領導者必須學會打造自己的生態系",
+   "u": "https://docs.google.com/document/d/1gjI7FlcixxiO6TpSLJcuSVYfEfv5UC8JbZ8z8GYBdTQ/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1gjI7FlcixxiO6TpSLJcuSVYfEfv5UC8JbZ8z8GYBdTQ.txt"
+  },
+  "n5": {
+   "t": "當世界變成多面向賽局：跨文化、多階段與多方談判的「Meta-Geo-Strategy」",
+   "u": "https://docs.google.com/document/d/1yRXr75qwMEYwMqSTOX1MBKVTMuF4z07AIveB5zLPRSo/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1yRXr75qwMEYwMqSTOX1MBKVTMuF4z07AIveB5zLPRSo.txt"
+  },
+  "d1208": {
+   "t": "演算法之外的真正賭局：當 AI 讓預測變便宜，企業該如何重構「多面向」的造局能力？",
+   "u": "https://docs.google.com/document/d/1-rTtBC-zUCMJXyIvxgDwc-1gYIjDXAF6nno05b8uEdE/edit?usp=sharing",
+   "date": "林益全，2026.12.08",
+   "f": "linked/document-1-rTtBC-zUCMJXyIvxgDwc-1gYIjDXAF6nno05b8uEdE.txt"
+  },
+  "d1209": {
+   "t": "誰在說誰的故事？撕開「全球治理」背後的霸權面具",
+   "u": "https://docs.google.com/document/d/1vz24rpyYx95RuOn6AArz3HpAxe_eto3kUqKiKPtKreM/edit?usp=sharing",
+   "date": "林益全，2026.12.09",
+   "f": "linked/document-1vz24rpyYx95RuOn6AArz3HpAxe_eto3kUqKiKPtKreM.txt"
+  },
+  "d1210": {
+   "t": "跨越典範轉移的資本賽局：在 AI 時代與高度不確定性中，如何辨識能贏得「下一個賽道（X）」的決策者？",
+   "u": "https://docs.google.com/document/d/1icTfSQjyuZ74p54IrX4qC8Zbn8_891tnpAmpGAPEIWM/edit?usp=sharing",
+   "date": "林益全，2026.12.10",
+   "f": "linked/document-1icTfSQjyuZ74p54IrX4qC8Zbn8_891tnpAmpGAPEIWM.txt"
+  },
+  "d1211": {
+   "t": "當局勢不再按劇本走：高度不確定性下，領導者的十個多面向思維準則",
+   "u": "https://docs.google.com/document/d/1EMJbUmSB_8gAZw-IPSnwt8GmF-Zv3bGYo4e95C266Kw/edit?usp=sharing",
+   "date": "林益全，2026.12.11",
+   "f": "linked/document-1EMJbUmSB_8gAZw-IPSnwt8GmF-Zv3bGYo4e95C266Kw.txt"
   }
  },
  "byCite": {
@@ -1355,7 +1421,7 @@ window.CITES={
      "loc": "❸ 2026/12/05",
      "q": [
       {
-       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
+       "t": "原教室的空調設備異常，因此教室改到：",
        "m": [
         "104教室"
        ]
@@ -4042,13 +4108,13 @@ window.CITES={
      "loc": "❸ 2026/12/05 模組三",
      "q": [
       {
-       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
+       "t": "原教室的空調設備異常，因此教室改到：",
        "m": [
         "104教室"
        ]
       },
       {
-       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
+       "t": "原教室的空調設備異常，因此教室改到：",
        "m": [
         "104教室"
        ]
@@ -4084,10 +4150,10 @@ window.CITES={
      "loc": "❹ 2026/12/12 模組四",
      "q": [
       {
-       "t": "㊙️ 請同學 08:50 之後再進教室**\n**🪡 永續與跨世代挑戰的全球治理**\n**🕜 09:00 ～ 18:00**\n**🚩 台大管理學院多功能生活廳 第二會議室**\n🗣️立體個案：公共政策的決策與AI\n饒慶鈺（前新北市秘書處長）",
+       "t": "㊙️ 請同學 08:50 之後再進教室**\n**🪡 永續與跨世代挑戰的全球治理**\n**🕜 09:00 ～ 18:00**\n**🚩 台大管理學院多功能生活廳 第二會議室**\n🗣️立體個案：公共政策的決策與AI\n饒慶鈺（台東縣新科議員，前外交官）",
        "m": [
         "永續與跨世代挑戰的全球治理",
-        "饒慶鈺（前新北市秘書處長）"
+        "饒慶鈺（台東縣新科議員，前外交官）"
        ]
       }
      ]
@@ -4130,7 +4196,7 @@ window.CITES={
        ]
       },
       {
-       "t": "原教室的空調設備異常，因此教室改到：【管理學院 二號館 104教室】",
+       "t": "原教室的空調設備異常，因此教室改到：",
        "m": [
         "104教室"
        ]
@@ -6198,6 +6264,214 @@ window.CITES={
      "q": [
       {
        "t": "一場課堂活動，讓原本在不同課程參與的夥伴有了合作的機會。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/06": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/06 日更",
+     "q": [
+      {
+       "t": "然而，這一講我想提出一個大膽的主張：AI 不但不會減少工作職缺，反而會大幅增加。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "j1206",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "這一個月課程空檔，我安排了史丹佛教授 Baba Shiv 來台訪問，接著又飛去矽谷開了各種會議。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "handout",
+     "loc": "2026/12/06 日更",
+     "q": [
+      {
+       "t": "這顆球，就是我所說的「造局點」：任何能被多方共同看見、共同操作的對象，它把「人盯著人」的對峙，改造成「人圍著物」的協作。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "j1206b",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "我常想，許多人把談判當成口才的比賽：怎麼說服對方、什麼時候出牌、怎麼把價格壓低。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/07": {
+   "s": [
+    {
+     "d": "n1",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "這些都不是「錯問題」，但都停留在戰術層級。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "n2",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在競爭激烈的地緣政治與商業競合世界中，我們常將談判視為一場高壓的智力角力。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "n3",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在這個全球化崩解、供應鏈重組、地緣政治升溫、科技平台互相侵蝕邊界的時代，人與組織面對的談判早已不是「兩個人坐在桌邊討論一筆交易」的單純場景。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "n4",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在過去十年裡，世界從未像今天這樣呈現多層次的碰撞。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "n5",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在這個多重危機並行的二十一世紀——地緣政治重組、供應鏈斷裂重塑、科技平台跨界競合、碳中和壓力席捲全球——談判早已不再是「兩個人坐在桌前交換條件」的世界。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/08": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/08 日更",
+     "q": [
+      {
+       "t": "然而，這其實問錯了層次。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "d1208",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "當時的 OURA 正處於令人稱羨的巔峰狀態：年營收朝 10 億美元大關邁進、年成長率維持在 100% 左右，且已經實現穩定獲利。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/09": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/09 日更",
+     "q": [
+      {
+       "t": "無論在國際地緣政治、總體經濟，還是在人工智慧（AI）與演算法全面滲透的商業世界裡，我們每天都被各種宏大詞彙包圍：「全球治理」、「良治」、「民主對抗專制」、「基於規則的國際秩序」，乃至大數據模型生成的「最佳解」。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "d1209",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "無論在國際關係、總體經濟，還是在人工智慧（AI）與演算法全面滲透的商業世界裡，我們每天都被各種宏大詞彙包圍：「全球治理」、「良治（Good Governance）」、「民主對抗專制」、「基於規則的國際秩序」，乃至大數據與 AI 模型生成的「最佳解」。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/10": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/10 日更",
+     "q": [
+      {
+       "t": "過去，企業與資本市場習慣相信品牌光環、組織規模與成功劇本；然而，史丹佛大學最新一項涵蓋近五萬筆創投交易的實證研究卻揭示了反直覺的真相：決定單筆投資成敗的關鍵，並非機構的金字招牌，而是決策者個人的認知穿透力。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "d1210",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "過去半個世紀，無論是跨國企業的策略規劃，還是風險投資（Venture Capital, VC）的資本配置，主流管理思維往往傾向於相信「品牌光環」、「規模優勢」與「過去的成功方程式」。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/12/11": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "2026/12/11 日更",
+     "q": [
+      {
+       "t": "Knight（1921）早就提醒我們，可以用機率衡量的是風險，無法衡量的才是不確定性，而利潤正是承擔後者的報酬。",
+       "m": []
+      }
+     ]
+    },
+    {
+     "d": "d1211",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "2026年11月12日，黃仁勳因婚外情風波辭去輝達總裁、執行長與董事職務。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜小組組內互評": {
+   "s": [
+    {
+     "d": "handout",
+     "loc": "小組組內互評",
+     "q": [
+      {
+       "t": "**請於 2026/12/12（六）下課前，完成組內互評。**",
        "m": []
       }
      ]
