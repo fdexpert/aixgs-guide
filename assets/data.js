@@ -1,12 +1,12 @@
-/* v1.13 週更：快照 2026-12-11；新增 12/06–12/11 日更與 12/07 談判延伸閱讀、模組四業師職稱更新、組內互評 */
+/* v1.14 週更：快照 2026-12-18；新增多面向思維模式八～十 */
 window.COURSE={
  "meta": {
   "title": "多面向思維：未來領導者的AI與地緣政治思考模式",
   "en": "Multifaceted Mindset: The AI-X-Gs Framework for Global Leaders",
   "term": "2026 115-1",
   "instructor": "林益全 Dr. William Lin",
-  "snapshot": "2026-12-11",
-  "version": "v1.13",
+  "snapshot": "2026-12-18",
+  "version": "v1.14",
   "docTitle": "2026 115-1 AIXGS 課程航線 Course Sail"
  },
  "framework": {
@@ -560,6 +560,13 @@ window.COURSE={
    "k": "due",
    "x": "每位同學各自進入所屬組別表單互評，不需評自己",
    "src": "課程航線 Tab 1｜小組組內互評"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "期末教學意見調查截止",
+   "k": "due",
+   "x": "12/7（一）至 12/18（五）；學校對填答者身分保密",
+   "src": "課程航線 Tab 1｜期末教學意見調查"
   }
  ],
  "assignments": [
@@ -2082,6 +2089,36 @@ window.COURSE={
    "k": "講義 12/10 列出的模組四參考文章之一（老師去年寫的三篇）。",
    "tags": [
     "治理"
+   ]
+  },
+  {
+   "d": "模式八",
+   "t": "古德哈特定律（Goodhart’s Law）：當我們為了分數而活，卻忘了為何出發",
+   "u": "https://docs.google.com/document/d/1sojjaxsnofzog3EljEyZDtK54rNjG3ERGsGE-MDhb98/edit?usp=sharing",
+   "k": "講義【多面向思維模式八】：當度量成為獎懲目標，它就不再是好的度量；只用線性指標管理員工，會逼出上下迎合指標的行為。",
+   "tags": [
+    "決策",
+    "治理"
+   ]
+  },
+  {
+   "d": "模式九",
+   "t": "別再用「偽勤奮」消耗核心人才：從沃德利地圖看懂 AI 時代的策略佈局",
+   "u": "https://docs.google.com/document/d/1IffNx1ZW2aEjXDzwUehEvM_KJT42is9ZxS3k3FLhp1c/edit?usp=sharing",
+   "k": "講義【多面向思維模式九】：策略不只是決定做什麼，更是決定「絕對不做什麼」；用沃德利地圖辨識價值地形，獨一無二留給自己，平平無奇外包。",
+   "tags": [
+    "決策",
+    "AI"
+   ]
+  },
+  {
+   "d": "模式十",
+   "t": "從「換腦快」到「破局深」：從 OODA 環進化到 FRAME 思維的完整心法",
+   "u": "https://docs.google.com/document/d/1E9HVS24U8zqfq5tK6jmvE6z-JIOesUBHmhvJHW3t9GU/edit?usp=sharing",
+   "k": "講義【多面向思維模式十】：把 OODA 環升維為 FRAME 思維（觀局、破框、定向、推進、復盤），不只求反應快，而是換腦快、破局深。",
+   "tags": [
+    "決策",
+    "多面向"
    ]
   }
  ],

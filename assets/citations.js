@@ -1,13 +1,13 @@
-/* v1.13 週更 2026-12-11。 */
+/* v1.14 週更 2026-12-18。 */
 window.CITES={
- "v": "1.13",
- "generated": "2026-12-11",
+ "v": "1.14",
+ "generated": "2026-12-18",
  "docs": {
   "handout": {
    "t": "《2026 115-1 AIXGS 課程航線 Course Sail》",
    "u": "http://tiny.cc/aixgs2026",
-   "date": "快照 2026-12-11",
-   "f": "2026-12-11/course-sail.md"
+   "date": "快照 2026-12-18",
+   "f": "2026-12-18/course-sail.md"
   },
   "syllabus": {
    "t": "《2026_115-1台大_AI-X-Gs_syllabus v1.1》",
@@ -380,6 +380,24 @@ window.CITES={
    "u": "https://docs.google.com/document/d/1EMJbUmSB_8gAZw-IPSnwt8GmF-Zv3bGYo4e95C266Kw/edit?usp=sharing",
    "date": "林益全，2026.12.11",
    "f": "linked/document-1EMJbUmSB_8gAZw-IPSnwt8GmF-Zv3bGYo4e95C266Kw.txt"
+  },
+  "m8": {
+   "t": "古德哈特定律（Goodhart’s Law）：當我們為了分數而活，卻忘了為何出發",
+   "u": "https://docs.google.com/document/d/1sojjaxsnofzog3EljEyZDtK54rNjG3ERGsGE-MDhb98/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1sojjaxsnofzog3EljEyZDtK54rNjG3ERGsGE-MDhb98.txt"
+  },
+  "m9": {
+   "t": "別再用「偽勤奮」消耗核心人才：從沃德利地圖看懂 AI 時代的策略佈局",
+   "u": "https://docs.google.com/document/d/1IffNx1ZW2aEjXDzwUehEvM_KJT42is9ZxS3k3FLhp1c/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1IffNx1ZW2aEjXDzwUehEvM_KJT42is9ZxS3k3FLhp1c.txt"
+  },
+  "m10": {
+   "t": "從「換腦快」到「破局深」：從 OODA 環進化到 FRAME 思維的完整心法",
+   "u": "https://docs.google.com/document/d/1E9HVS24U8zqfq5tK6jmvE6z-JIOesUBHmhvJHW3t9GU/edit?usp=sharing",
+   "date": "林益全",
+   "f": "linked/document-1E9HVS24U8zqfq5tK6jmvE6z-JIOesUBHmhvJHW3t9GU.txt"
   }
  },
  "byCite": {
@@ -6472,6 +6490,48 @@ window.CITES={
      "q": [
       {
        "t": "**請於 2026/12/12（六）下課前，完成組內互評。**",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/模式八": {
+   "s": [
+    {
+     "d": "m8",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在數位轉型與人工智慧全面滲透企業決策的今天，許多管理者陷入了一種更精緻的迷思：既然我們擁有了前所未有的算力與數據顆粒度，只要把關鍵績效指標（KPI）設計得足夠精密，就能在不確定的時代裡精準駕馭組織。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/模式九": {
+   "s": [
+    {
+     "d": "m9",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "在台大管理學院教書，以及過去這十幾年帶領度金針資本（WISKEY Capital）在矽谷與亞洲投資科技新創的過程中，我經常遇到許多極度勤奮的創業者與企業高階主管。",
+       "m": []
+      }
+     ]
+    }
+   ]
+  },
+  "課程航線 Tab 1｜2026/模式十": {
+   "s": [
+    {
+     "d": "m10",
+     "loc": "全文",
+     "q": [
+      {
+       "t": "想像一下：你是一名急診室醫師，救護車推進來一名滿身是血、意識模糊的傷患，家屬在一旁崩潰尖叫，心電監護儀發出刺耳的警報；或者，專案在交付前夕突然爆雷，合作夥伴在會議室裡推卸責任；又或者，競爭對手剛剛發表了一款顛覆市場的新產品，團隊內部陷入恐慌與指責。",
        "m": []
       }
      ]
